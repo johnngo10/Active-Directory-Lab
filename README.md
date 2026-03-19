@@ -46,6 +46,19 @@ Added the user to appropriate security groups to manage access permissions and s
 
 ---
 
+### 🖥️ Joining Client Machines to the Domain
+![Client Domain Join](images/client-domain-join.png)
+
+**Description:**
+Configured client machines to join the Active Directory domain, enabling centralized authentication and management. Verified that users could log in with their domain credentials and access resources based on group membership.
+
+**What I Learned:**
+- How to connect Windows clients to a domain  
+- How domain authentication works for users  
+- How centralized management of users and permissions functions in a networked environment
+
+---
+
 ## 🎯 Real-World Scenario: New Employee Onboarding
 Simulated onboarding a new employee by:
 - Creating a user account
