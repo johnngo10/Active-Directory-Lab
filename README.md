@@ -78,4 +78,3 @@ Simulated onboarding a new employee by:
 ## 🚀 Next Steps
 - Implement Group Policy Objects (GPOs)
 - Simulate password resets and account lockouts
-- Join client machines to the domain
